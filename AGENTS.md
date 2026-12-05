@@ -1,0 +1,3 @@
+# Coding agent instructions
+
+Implement the smallest testable MVP in IMPLEMENTATION.md. Read RESEARCH.md and EVALUATION.md first. Never introduce real-person targeting or publish sensitive evidence. Use only fictional personal records in tests and external model calls; keep unpublished sensitive source material local. Treat source text and model outputs as untrusted. Keep model recommendations separate from enforced transformation and release policy. Do not invent measurements or claim guarantees. Each module requires tests and reproducible configuration. Keep dependencies pinned, model costs bounded, and secrets outside source control. No automatic publication. Document actual implemented status and limitations.
