@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+data/private/
+data/ground_truth/private/
+experiments/private/
+*.key
