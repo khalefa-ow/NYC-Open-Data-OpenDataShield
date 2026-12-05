@@ -23,6 +23,12 @@ OpenDataShield investigates publisher-side defenses: how can new data releases r
 
 ## NYC Open Data Week 2027
 
+**Official submission:** [Open Data Week 2027 proposal form (Airtable)](https://airtable.com/appzJ520CN5fBEv3o/pag000OdYWZoLdTO8/form)
+
+**Deadline:** Sunday, December 6, 2026, at 11:59 PM ET. **Festival:** March 27–April 11, 2027.
+
+[Official FAQ](https://opendataweek.nyc/faq/) · [Proposal review guidelines](https://opendataweek.nyc/2026/09/24/how-we-review-open-data-week-proposals/)
+
 Proposed session: **The Hidden Privacy Risks of Open Data in the Age of AI**. Participants will compare publication strategies in a controlled privacy lab. No programming experience is required. NYC public service, building and geographic dataset schemas and approved aggregate statistics will inform the synthetic examples. This does not assert vulnerabilities in actual NYC datasets.
 
 [Read the festival proposal](PROPOSAL.md) · [Research plan](RESEARCH.md) · [Architecture](ARCHITECTURE.md) · [Implementation](IMPLEMENTATION.md) · [Evaluation](EVALUATION.md) · [Roadmap](ROADMAP.md)
