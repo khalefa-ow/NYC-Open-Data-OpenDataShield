@@ -1,5 +1,13 @@
 # The Hidden Privacy Risks of Open Data in the Age of AI
 
+## Official submission form
+
+**Official submission:** [Open Data Week 2027 proposal form (Airtable)](https://airtable.com/appzJ520CN5fBEv3o/pag000OdYWZoLdTO8/form)
+
+**Deadline:** Sunday, December 6, 2026, at 11:59 PM ET. **Festival:** March 27–April 11, 2027.
+
+[Official FAQ](https://opendataweek.nyc/faq/) · [Proposal review guidelines](https://opendataweek.nyc/2026/09/24/how-we-review-open-data-week-proposals/)
+
 ## Event description
 
 Open data helps residents, journalists, researchers and community organizations understand their cities. But what happens when AI makes it much easier to extract information from public documents, combine datasets and infer facts that were never intended to be disclosed? Conventional anonymization can remove explicit identifiers without adequately addressing sensitive context or the cumulative effects of multiple releases.
